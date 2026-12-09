@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.0.3 - 2026-12-09
+
+<!-- Release notes generated using configuration in .github/release.yml at 2.0.3 -->
+
+## What's Changed
+### Dependencies
+* deps: bump the go-modules group with 5 updates by @dependabot[bot] in https://github.com/iamvirul/sarc/pull/84
+* deps: bump the go-modules group with 6 updates by @dependabot[bot] in https://github.com/iamvirul/sarc/pull/85
+* deps: bump the go-modules group with 6 updates by @dependabot[bot] in https://github.com/iamvirul/sarc/pull/86
+
+
+**Full Changelog**: https://github.com/iamvirul/sarc/compare/2.0.2...2.0.3
+
+---
+
 ## 2.0.2 - 2026-11-16
 
 <!-- Release notes generated using configuration in .github/release.yml at 2.0.2 -->
